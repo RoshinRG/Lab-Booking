@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 70 70" width="128" height="128" class="li" role="img" aria-label="Welding Set"><style>.li{fill:none;stroke:var(--li-line,#24324a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.li .li-f{fill:var(--li-accent,#e8590c);stroke:none}.li .li-k{fill:var(--li-bg,#fff)}.li .li-h{stroke:var(--li-accent,#e8590c)}.li .li-thick{stroke-width:5;opacity:.35}
+.li .li-a{stroke:var(--li-accent,#e8590c);animation:2s ease-in-out infinite}
+.li-spin{animation-name:li-spin!important;animation-timing-function:linear!important}@keyframes li-spin{to{transform:rotate(360deg)}}
+.li-blink{animation-name:li-blink!important;animation-duration:1.2s!important}@keyframes li-blink{50%{opacity:.15}}
+.li-pulse{animation-name:li-pulse!important}@keyframes li-pulse{50%{transform:scale(1.18)}}
+.li-sx{animation-name:li-sx!important}@keyframes li-sx{0%,100%{transform:translateX(-5px)}50%{transform:translateX(5px)}}
+.li-sy{animation-name:li-sy!important}@keyframes li-sy{0%,100%{transform:translateY(-3px)}50%{transform:translateY(5px)}}
+.li-bob{animation-name:li-bob!important}@keyframes li-bob{50%{transform:translateY(-4px)}}
+.li-swing{animation-name:li-swing!important}@keyframes li-swing{0%,100%{transform:rotate(-40deg)}50%{transform:rotate(40deg)}}
+.li-rev{animation-name:li-rev!important}@keyframes li-rev{0%,100%{transform:rotate(-110deg)}60%{transform:rotate(100deg)}}
+.li-draw{stroke-dasharray:100;animation-name:li-draw!important;animation-duration:2.6s!important}@keyframes li-draw{0%{stroke-dashoffset:100}60%,100%{stroke-dashoffset:0}}
+.li-flow{stroke-dasharray:5 5;animation-name:li-flow!important;animation-timing-function:linear!important;animation-duration:.8s!important}@keyframes li-flow{to{stroke-dashoffset:-20}}
+.li-rise{animation-name:li-rise!important;animation-duration:1.6s!important}@keyframes li-rise{0%{transform:translateY(4px);opacity:0}40%{opacity:1}100%{transform:translateY(-7px);opacity:0}}
+.li-feed{animation-name:li-feed!important}@keyframes li-feed{0%{transform:translateY(-6px)}70%,100%{transform:translateY(3px)}}
+.li-grow{animation-name:li-grow!important;animation-duration:1.1s!important}@keyframes li-grow{50%{transform:scaleY(.4)}}
+.li-jl{animation-name:li-jl!important;animation-duration:1.4s!important}@keyframes li-jl{50%{transform:rotate(-7deg)}}
+.li-jr{animation-name:li-jr!important;animation-duration:1.4s!important}@keyframes li-jr{50%{transform:rotate(7deg)}}
+.li-cal{animation-name:li-cal!important}@keyframes li-cal{0%,100%{transform:translateX(0)}50%{transform:translateX(13px)}}
+.li-roll{animation-name:li-roll!important;animation-timing-function:linear!important}@keyframes li-roll{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
+.li-wave{animation-name:li-wave!important}@keyframes li-wave{50%{transform:translateY(3px)}}
+.li-hue{animation-name:li-hue!important}@keyframes li-hue{to{filter:hue-rotate(360deg)}}
+.li-spark{animation-name:li-spark!important}@keyframes li-spark{50%{transform:scale(.6);opacity:.2}}
+.li-build{animation-name:li-build!important}@keyframes li-build{0%{opacity:0}30%,80%{opacity:1}100%{opacity:0}}
+.li-arm{animation-name:li-arm!important}@keyframes li-arm{50%{transform:rotate(11deg)}}
+.li-wiggle{animation-name:li-wiggle!important}@keyframes li-wiggle{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.li-charge{animation-name:li-build!important}
+@media (prefers-reduced-motion:reduce){.li .li-a{animation:none!important}}</style><rect x="4" y="32" width="26" height="24" rx="4"/><circle cx="12" cy="44" r="4"/><circle cx="22" cy="44" r="2" class="li-f"/><path d="M10 32v-6h14v6M30 50q14 8 14-10M38 40l6-2 12-14M36 56h24"/><g class="li-a li-spark" style="transform-origin:56px 24px;animation-delay:0s;animation-duration:0.5s"><path d="M56 18v-8M62 24h-2M50 18l-5-5M60 18l3-4M58 30l4 4"/></g><g class="li-a li-pulse" style="transform-origin:56px 24px;animation-delay:0s;animation-duration:0.4s"><circle cx="56" cy="24" r="3" class="li-f"/></g></svg>

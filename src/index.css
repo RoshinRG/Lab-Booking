@@ -1,0 +1,298 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+
+/* ---------- Design tokens ---------- */
+:root {
+  color-scheme: dark;
+
+  /* brand */
+  --op-navy: #181B22;
+  --op-blue: #F59E0B;
+  --op-red: #7C3AED;
+  --op-silver: #2A2F3A;
+  --op-bg: #0F1115;
+  --op-amber: #F5B83D;
+
+  --ink: #ECEEF3;
+  --nav-end: var(--op-navy);
+  --accent: var(--op-blue);
+  --accent-dark: #FBBF24;
+  --accent-rgb: 245, 158, 11;
+  --accent-soft: #3A2A0A;
+  --accent-glow: #8B5CF6;
+  --link: #FBBF24;
+  --link-rgb: 251, 191, 36;
+
+  /* surfaces */
+  --page: var(--op-bg);
+  --surface: #181B22;
+  --surface-alt: #20242D;
+  --surface-head: #20242D;
+  --surface-hover: #292E39;
+  --surface-stripe: #1B1F27;
+
+  /* lines and text */
+  --line: var(--op-silver);
+  --line-soft: #232731;
+  --line-strong: #474E5E;
+  --text: #ECEEF3;
+  --muted: #A2A9B8;
+
+  /* shape */
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 4px 14px rgba(0, 0, 0, 0.25);
+  --ring: 0 0 0 0.2rem rgba(var(--accent-rgb), 0.45);
+
+  /* status tints */
+  --ok-bg: #0F2A40;      --ok-text: #38BDF8;
+  --warn-bg: #33280F;    --warn-text: #F5B83D;
+  --bad-bg: #3A1620;     --bad-text: #FF8A9B;
+  --neutral-bg: #292E39; --neutral-text: #C3C9D6;
+
+  /* fonts */
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Bricolage Grotesque", var(--font-body);
+
+  /* bootstrap overrides */
+  --bs-body-font-family: var(--font-body);
+  --bs-body-color: var(--text);
+  --bs-body-color-rgb: 236, 238, 243;
+  --bs-body-bg: var(--page);
+  --bs-body-bg-rgb: 15, 17, 21;
+  --bs-secondary-color: var(--muted);
+  --bs-primary: var(--accent);
+  --bs-primary-rgb: var(--accent-rgb);
+  --bs-link-color: var(--link);
+  --bs-link-color-rgb: var(--link-rgb);
+  --bs-link-hover-color: #A78BFA;
+  --bs-link-hover-color-rgb: 167, 139, 250;
+  --bs-border-color: var(--line);
+  --bs-emphasis-color: #FFFFFF;
+  --bs-emphasis-color-rgb: 255, 255, 255;
+  --bs-secondary-bg: var(--surface-alt);
+  --bs-tertiary-bg: var(--surface);
+}
+
+/* ---------- Navbar ---------- */
+.navbar { background: var(--nav-end) !important; }
+
+/* ---------- Role badges ---------- */
+.badge.role-staff,
+.badge.role-student {
+  background: var(--op-red);
+  color: #FFFFFF;
+}
+
+/* ---------- Base ---------- */
+html { scroll-behavior: smooth; }
+
+body {
+  min-height: 100vh;
+  line-height: 1.55;
+  font-family: var(--font-body);
+  color: var(--text);
+  background:
+    radial-gradient(900px 400px at 100% -10%, rgba(var(--accent-rgb), 0.14), transparent 60%),
+    var(--page);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  color: var(--ink);
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+h1.h4 {
+  font-weight: 700;
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.6rem);
+}
+
+h2.h5 {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+a { text-underline-offset: 0.2em; }
+
+.text-secondary { color: var(--muted) !important; }
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+/* ---------- Bootstrap components ---------- */
+.card {
+  --bs-card-bg: var(--surface);
+  --bs-card-color: var(--text);
+  --bs-card-border-color: var(--line);
+  --bs-card-border-radius: var(--radius);
+}
+
+.table {
+  --bs-table-bg: var(--surface);
+  --bs-table-color: var(--text);
+  --bs-table-border-color: var(--line-soft);
+}
+
+.form-control,
+.form-select {
+  background-color: var(--surface-alt);
+  border-color: var(--line);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--surface-alt);
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: var(--ring);
+}
+
+.form-control::placeholder { color: var(--muted); }
+
+.btn-primary {
+  --bs-btn-color: #111111;
+  --bs-btn-hover-color: #111111;
+  --bs-btn-active-color: #111111;
+  --bs-btn-disabled-color: #111111;
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent-dark);
+  --bs-btn-hover-border-color: var(--accent-dark);
+  --bs-btn-active-bg: var(--accent-dark);
+  --bs-btn-active-border-color: var(--accent-dark);
+  --bs-btn-disabled-bg: var(--accent);
+  --bs-btn-disabled-border-color: var(--accent);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--link);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-color: #111111;
+  --bs-btn-active-color: #111111;
+  --bs-btn-hover-bg: var(--accent);
+  --bs-btn-hover-border-color: var(--accent);
+  --bs-btn-active-bg: var(--accent-dark);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--muted);
+  --bs-btn-border-color: var(--line-strong);
+  --bs-btn-hover-color: var(--text);
+  --bs-btn-hover-bg: var(--surface-hover);
+  --bs-btn-hover-border-color: var(--line-strong);
+  --bs-btn-active-bg: var(--surface-hover);
+}
+
+/* ---------- Accessibility ---------- */
+a:focus-visible,
+.nav-link:focus-visible,
+.navbar-toggler:focus-visible {
+  outline: 2px solid var(--accent-glow);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* ---------- Scrollbars ---------- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+/* ---------- Staff table actions (by position: Edit, Maintenance, Disable, Details) ---------- */
+table td:last-child :is(button, a) {
+  --action: #FBBF24;
+  color: var(--action) !important;
+  background: transparent !important;
+  border: 1px solid var(--action) !important;
+  opacity: 1;
+}
+table td:last-child :is(button, a):nth-child(2) { --action: #A78BFA; }
+table td:last-child :is(button, a):nth-child(3) { --action: #FF8A9B; }
+table td:last-child :is(button, a):nth-child(4) { --action: #38BDF8; }
+
+table td:last-child :is(button, a):is(:hover, :focus-visible) {
+  color: #111111 !important;
+  background: var(--action) !important;
+}
+table td:last-child button:disabled { opacity: 0.45; }
+
+/* ---------- Secondary buttons (Refresh etc.) ---------- */
+.btn-outline-secondary,
+.btn-light {
+  color: var(--text) !important;
+  background: transparent !important;
+  border-color: var(--line-strong) !important;
+}
+.btn-outline-secondary:hover,
+.btn-light:hover { background: var(--surface-hover) !important; }
+
+/* ---------- Booking card: has the Purpose box, but no dropdown ---------- */
+#root :is(div, aside, section, form):has(textarea):not(:has(select)) {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+}
+#root :is(div, aside, section, form):not(:has(select)):has(textarea)
+:is(input, textarea, button:not([type="submit"])) {
+  background: var(--surface-alt) !important;
+  color: var(--text) !important;
+  border-color: var(--line-strong) !important;
+}
+
+/* ---------- Search box ---------- */
+#root input[placeholder^="Search equipment"] {
+  background: var(--surface-alt) !important;
+  color: var(--text) !important;
+}
+
+/* ---------- Quick kits (class name is a guess) ---------- */
+#root :is(button, article, div)[class*="kit-card" i],
+#root button[class*="kit" i] {
+  background: var(--surface-alt) !important;
+  color: var(--text) !important;
+  border-color: var(--line-strong) !important;
+}
+
+/* ---------- Equipment cards: rotating accent colours ---------- */
+#root :is(article, div)[class*="card" i]:has(:is(h2, h3, h4, h5)):has(:is(button, a)):not(:has(textarea, select, table, input)) {
+  --c: #F59E0B;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--c) 16%, #181B22), #181B22 55%) !important;
+  border: 1px solid color-mix(in srgb, var(--c) 35%, #2A2F3A) !important;
+  border-top: 3px solid var(--c) !important;
+  color: #ECEEF3 !important;
+  transition: transform 0.2s, border-color 0.2s;
+
+  &:nth-child(4n + 2) { --c: #8B5CF6; }
+  &:nth-child(4n + 3) { --c: #38BDF8; }
+  &:nth-child(4n + 4) { --c: #FB7185; }
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: var(--c) !important;
+  }
+
+  [class*="icon" i] {
+    background: color-mix(in srgb, var(--c) 22%, transparent) !important;
+    color: var(--c) !important;
+  }
+
+  :is([class*="status" i], [class*="badge" i], [class*="available" i]) {
+    background: #0F2A40 !important;
+    color: #38BDF8 !important;
+  }
+
+  :is(button, a) { color: var(--c) !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &:hover { transform: none; }
+  }
+}
