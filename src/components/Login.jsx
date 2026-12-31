@@ -270,7 +270,7 @@ export default function Login() {
         </div>
       </section>
       <section className="login-access" aria-labelledby="login-heading">
-        <div className="login-card">
+        <div className={`login-card auth-card${portalRole === "staff" ? " staff" : ""}`}>
           <p className="eyebrow mb-3">{portalRole === "staff" ? "Staff console" : "Student portal"}</p>
           <h2 id="login-heading">{portalRole === "staff" && mode === "login" ? "Staff sign in" : modes[mode].title}</h2>
           <p className="login-detail">

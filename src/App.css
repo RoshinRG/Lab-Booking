@@ -1190,16 +1190,6 @@
 .login-shell--staff .text-action:hover:not(:disabled) { color: #403a9f; }
 .login-shell--staff .login-switch { border-color: #e4e6f1; }
 
-.login-shell--staff .login-form .btn-primary {
-  border-color: #514bb8;
-  background: #514bb8;
-}
-
-.login-shell--staff .login-form .btn-primary:hover {
-  border-color: #403a9f;
-  background: #403a9f;
-}
-
 .staff-preview {
   margin: 1.5rem 0;
   padding: 1.1rem;
@@ -1439,4 +1429,46 @@
   .equipment-hero-stats div { padding: 0.15rem 0.5rem; }
   .equipment-hero-stats strong { font-size: 1rem; }
   .equipment-hero-stats span { font-size: 0.58rem; }
+}
+
+.auth-card {
+  --accent: #0f766e;
+  color-scheme: light;
+  background: #fff;
+  color: #1f2937;
+}
+.auth-card.staff { --accent: #b45309; }
+
+.auth-card h1,
+.auth-card h2,
+.auth-card label { color: #111827; }
+.auth-card p { color: #4b5563; }
+
+.auth-card input {
+  background: #fff;
+  color: #111827;
+  border: 1px solid #cbd5e1;
+}
+.auth-card input + button {
+  background: #fff !important;
+  color: #111827 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+.auth-card input::placeholder { color: #6b7280; }
+.auth-card input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+  outline: none;
+}
+
+.auth-card button[type="submit"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.auth-card a,
+.auth-card .eyebrow,
+.auth-card .text-action { color: var(--accent); }
+.auth-card .text-action:hover:not(:disabled) {
+  color: color-mix(in srgb, var(--accent) 85%, #000);
 }
